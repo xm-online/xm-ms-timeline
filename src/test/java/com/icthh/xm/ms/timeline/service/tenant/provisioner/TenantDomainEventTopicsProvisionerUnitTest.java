@@ -42,6 +42,7 @@ public class TenantDomainEventTopicsProvisionerUnitTest {
         verify(tenantConfigRepository).createConfigsFullPath(eq("NEWTENANT"), configurations.capture());
         assertThat(configurations.getValue()).extracting(Configuration::getPath).containsExactly(PATH);
         assertThat(configurations.getValue().getFirst().getContent())
-            .contains("\"event.newtenant.db\"", "\"event.newtenant.web\"", "\"event.newtenant.lep\"");
+            .contains("\"event.newtenant.db\"", "\"event.newtenant.web\"", "\"event.newtenant.lep\"")
+            .doesNotContain("autoCreateTopic: null");
     }
 }
