@@ -6,15 +6,18 @@ topics:
     typeKey: event.db
     backOffPeriod: 1
     groupId: timeline
+    autoCreateTopic: true
   - key: web
     topicName: event.tenantName.web
     retriesCount: 4
     typeKey: event.web
     backOffPeriod: 1
     groupId: timeline
+    autoCreateTopic: true
   - key: lep
     topicName: event.tenantName.lep
     retriesCount: 4
     typeKey: event.lep
     backOffPeriod: 1
     groupId: timeline
+    autoCreateTopic: true
